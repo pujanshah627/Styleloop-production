@@ -6,7 +6,7 @@ A real-world website independently designed and developed for a clothing rental 
 
 ✨ About the Project
 
-Styleloops is a premium clothing rental business focused on making designer bridal and ethnic wear more accessible through a digital-first experience.
+Styleloops is a premium clothing rental business focused on making fashion more accessible through a digital-first experience.
 
 I independently developed the complete website for the business, transforming its brand and rental offering into an online storefront where visitors can explore its fashion offerings and discover the brand.
 
